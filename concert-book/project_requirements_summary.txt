@@ -1,0 +1,51 @@
+Concert Booking Project Requirements and Summary
+==============================================
+
+1. Project Type
+- Backend-based concert booking application
+- Backend: Node.js + Express.js
+- Database: MongoDB (recommended) or MySQL
+- Authentication: JWT-based user authentication
+
+2. Backend Requirements
+- Node.js
+- Express.js
+- MongoDB and Mongoose
+- dotenv for environment variables
+- cors for frontend-backend communication
+- bcryptjs for password hashing
+- jsonwebtoken for authentication
+- nodemon for development
+
+3. Common Packages to Install
+- Backend:
+  - npm install express mongoose dotenv cors bcryptjs jsonwebtoken nodemon
+
+4. Project Summary
+- Users can browse upcoming concerts.
+- Users can register, login, and book tickets.
+- Admin can manage concerts, venues, and bookings.
+- The backend handles authentication, booking logic, and database operations.
+- The project is API-based and can be consumed by a frontend later.
+
+6. API Integration Summary
+- Client requests are sent to backend API endpoints.
+- Backend returns JSON responses for concerts, users, bookings, and authentication.
+- CORS is enabled if the API is used by another frontend.
+
+7. Example Endpoints
+- POST /api/auth/register         -> Register a new user
+- POST /api/auth/login            -> User login
+- GET  /api/concerts              -> Get all concerts
+- GET  /api/concerts/:id          -> Get one concert
+- POST /api/concerts              -> Add a new concert
+- PUT  /api/concerts/:id          -> Update concert details
+- DELETE /api/concerts/:id        -> Delete concert
+- POST /api/bookings              -> Create a booking
+- GET  /api/bookings/:userId      -> Get bookings for a user
+- GET  /api/admin/bookings        -> Get all bookings (admin)
+
+8. Basic Commands
+- Backend:
+  - npm install
+  - npm run dev
